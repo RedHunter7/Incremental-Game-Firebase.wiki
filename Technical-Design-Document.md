@@ -32,50 +32,57 @@
 7. Other Notes
 
 ## 1. Introduction
-Incremental Game merupakan sebuah Game Casual dimana player diharuskan untuk meng-klik gambar koin secara terus-menerus untuk mendapatkan koin sebanyak-banyaknya. Game ini menggunakan koin untuk membeli beberapa item yang bisa digunakan untuk mempermudah pemain dalam mengumpulkan koin.
+Incremental Game merupakan sebuah Game Casual dimana player diharuskan untuk meng-klik gambar koin secara terus-menerus untuk mendapatkan gold sebanyak-banyaknya. Game ini menggunakan gold untuk membeli beberapa item yang bisa digunakan untuk mempermudah pemain dalam mengumpulkan koin.
 
 ### 1.1 Purpose and Objective
 Game ini ditargetkan untuk pemain Casual yang hanya punya waktu sedikit untuk bermain game dan dimainkan di sela-sela waktu aktifitas para pemain.<br>
 Target utama dari game ini mengumpulkan koin sebanyak-banyaknya.
 ### 1.2 Project Scope
 Game ini mengimplementasikan fitur-fitur berikut.
-* 
+* Fitur klik koin untuk mendapatkan gold.
+* Cloud Save dimana pencapaian pemain tidak akan hilang ketika berpindah device.
+* in-game currency yang bisa digunakan untuk membeli item.
+* in-game item untuk mempermudah pemain dalam mengumpulkan koin
 
 ## 2. Technical Overview
 
 ### 2.1 Target System Requirements
-* Platform/OS: Android 4.1 API level 16 
+* Platform/OS: Android 4.4 API level 19 
 * RAM: 512MB
 
-### 2.2 Project Scope
+### 2.2 Tools Used
 | Users         | Tool          | Use           |
 | ------------- | ------------- | ------------- |
-| 5-10-2021     | 0.0           | Adli          |
-| 5-10-2021     | 0.0           | Adli          |
+| Prog          | Unity         | 2020.2.14f1   |
+| Prog          | Firebase      | 8.3           |
 
 ### 2.3 Engines & Middleware
+Game ini dibuat dengan Unity Engine 2D sebagai core game-nya dan Firebase sebagai cloud save dan analytic.
 
 ### 2.4 File Format
-| x             | y             | z             |
-| ------------- | ------------- | ------------- |
-| 5-10-2021     | 0.0           | Adli          |
-| 5-10-2021     | 0.0           | Adli          |
+| x             | y             | z                        |
+| ------------- | ------------- | ------------------------ |
+| Assets        | .png          | Image Used in game       |
+| Code Scripts  | .cs           | Game Script              |
 
 ### 2.5 Technical Code
 * 2.5.1 Technical Specification <br>
  Platform             : Android Mobile
  Programming Language : C#
 
-## 3. Technical Overview
-### 3.1 Fitur A
-* 3.1.1 Solution 1
-* 3.1.2 Solution 2
+## 3. Technical Feature
+### 3.1 Klik Gambar koin untuk mendapatkan Gold 
+* 3.1.1 UI Tap Area Panel
+Agar Gold bisa bertambah ketika Gmbar koin ditekan maka perlu membuat GameObject Tap Area yang berfungsi sebagai area user interface yang akan diklik oleh para pemain. Pada GameObject tap Area dimasukkan Script yang bernama TapArea.cs. Skrip TapArea berisi kode handler ketika suatu objek di klik oleh pemain. 
 * 3.1.1 Selected Implementation
-### 3.2 Fitur B
-* 3.2.1 Solution 1
-* 3.2.2 Solution 2
-* 3.2.1 Selected Implementation
+Dengan membuat GameObject TapArea sebagai area user interface, kita bisa mengubah lebar dan panjang area UI yang akan di klik oleh user nanti
 
+### 3.2 Cloud Save
+* 3.2.1 Firebase
+Untuk menyimpan pencapaian pemain ketika bermain game, maka dibutuhkan layanan firebase yang bisa menyimpan data-data pencapaian user dan user tidak akan takut untuk kehilangan pencapaian game apabila berpindah device.
+* 3.2.1 Selected Implementation
+Layanan Firebase digunakan karena firebase telah di support oleh unity sebagai layanan untuk menyimpan data.
+ 
 ## 4. Technical Design
 ### 4.1 Class Diagram
 ### 4.2 Activity Diagram
