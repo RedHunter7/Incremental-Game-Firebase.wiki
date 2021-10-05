@@ -90,9 +90,12 @@ Layanan Firebase digunakan karena firebase telah di support oleh unity sebagai l
 ![Activity Diagram](https://raw.githubusercontent.com/RedHunter7/Incremental-Game-Firebase/main/Image/Flow%20Chart_Incremental%20Game.png)
 
 ## 5. Administrative Data
-### 5.1 Server
-### 5.2 Database
-### 5.3 Other
+### 5.1 Cloud Storage
+| Item                 | Value                                        | Note          |
+| -------------------- | -------------------------------------------- | ------------- |
+| Host IP              |                                              |               |
+| Domain Name          | gs://incremental-game-39743.appspot.com      |               |
+| Google store account | adlirafif42121@gmail.com                     |               |
 
 ## 6. Reusable Codes
 ### 6.1 Modul A
