@@ -85,7 +85,9 @@ Layanan Firebase digunakan karena firebase telah di support oleh unity sebagai l
  
 ## 4. Technical Design
 ### 4.1 Class Diagram
+![Class Diagram](https://raw.githubusercontent.com/RedHunter7/Incremental-Game-Firebase/main/Image/Class%20Diagram_Incremental%20Game.png)
 ### 4.2 Activity Diagram
+![Activity Diagram](https://raw.githubusercontent.com/RedHunter7/Incremental-Game-Firebase/main/Image/Flow%20Chart_Incremental%20Game.png)
 
 ## 5. Administrative Data
 ### 5.1 Server
