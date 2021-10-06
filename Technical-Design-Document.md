@@ -98,8 +98,23 @@ Layanan Firebase digunakan karena firebase telah di support oleh unity sebagai l
 | Google store account | adlirafif42121@gmail.com                     |               |
 
 ## 6. Reusable Codes
-### 6.1 Modul A
-* 6.1.1 Description
-* 6.1.2 How to Use
+### 6.1 UserDataManager.Save(bool uploadToCloud = false)
+* 6.1.1 Description<br>
+Modul ini digunakan untuk menyimpan pencapaian pemain ke local & cloud storage. Di dalam modul ini dikasih pilihan apakah mau menyimpan pencapaian pemain di cloud atau tidak tergantung dari nilai parameter itu sendiri.
 
-## Other Notes
+* 6.1.2 How to Use<br>
+Bila ingin menyimpan suatu pencapaian pemain ke cloud atau local storage, maka kita tinggal memanggil modul tersebut. Apabila kita ingin menyimpannya ke cloud storage maka tinggal kasih nilai `true` pada parameter dalam modul. 
+
+### 6.2 UserDataManager.Progress.Gold
+* 6.2.1 Description<br>
+Modul ini digunakan untuk menyimpan nilai gold pada game ini. Nilai dari modul ini bisa bertambah apabila pemain terus meng-klik koin atau berkurang apabila nilai dari modul ini digunakan untuk membeli/upgrade item.
+
+* 6.2.2 How to Use<br>
+Modul ini digunakan ketika kita ingin menambah atau mengurangi gold pada Game. Modul ini juga bisa digunakan sebagai perbandingan harga item. Sebagai contoh : apabila nilai dari modul ini kurang dari harga item, maka kita belum bisa membeli item tersebut.
+
+### 6.3 GameManager.AddGold(double value)
+* 6.3.1 Description<br>
+Modul ini digunakan untuk menambah nilai Gold pada game. Apabila modul ini dipanggil maka otomatis nilai dari modul `UserDataManager.Progress.Gold` juga bertambah sesuai dengan nilai paramater `value` dan langsung menyimpan pencapaian pemain dengan memanggil modul `UserDataManager.Save(bool uploadToCloud = false)`.
+
+* 6.3.2 How to Use<br>
+Modul ini digunakan ketika kita ingin menambah/Mengurangi gold pada Game. Contoh penggunaannya pada skrip TapArea.CS ketika setelah meng-upgrade item, maka dipanggil modul `GameManager.Instance.AddGold (-upgradeCost)` yang mengurangi nilai Gold pada game.
